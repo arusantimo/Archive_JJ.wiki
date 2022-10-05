@@ -1,5 +1,4 @@
-왜 let const는 TDZ에 들어가게 되는것인가 ?
-
+Q. let const는 선언부에서 TDZ에 걸리는 과정?
 var와 let const의 선언 초기화 할당 과정에서의 차이를 v8 parse 처리 과정으로 알아본다.
 
 ---
