@@ -19,7 +19,15 @@ var와 let const의 선언 초기화 할당 과정에서의 차이를 v8 parse �
 
 [parser.cc](https://github.com/v8/v8/blob/main/src/parsing/parser.cc)
 
+[variables.h](https://github.com/v8/v8/blob/main/src/ast/variables.h)
 일단 넘어가서 이후 과정에선 간단하게 알수 있다. 
 
+variables.h 코드를 리딩하다 보면 DefaultInitializationFlag 함수에서 반환하는것을 확인해 보면 VariableMode::kVar인 경우
 
+kCreatedInitialized 초기화된값 kNeedsInitialization 값을 리턴한다. 즉, 선언 이후 과정에서 초기화 필요여부 키워드로 판단하는것이다.
 
+코드에서 확인할수 있지만 Kvar는 바로 AllocateTo 메서드를 통해 메모리에 값이 할당 된다.
+
+이렇게 var는 TDZ에서 제외될수 있다.
+
+TDZ > 초기화 전까지 변수에 접근 할수 없는 단계로써 블럭 스콥 안에서 시작된다. 초기화 완료 되면 접근 가능함으로 TDZ 해지.
