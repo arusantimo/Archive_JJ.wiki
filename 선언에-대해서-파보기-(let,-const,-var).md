@@ -11,6 +11,13 @@ Q. let const는 선언부에서 TDZ에 걸리는 과정?이 모호하기 떄문�
 
 [AST 예시](https://esprima.org/demo/parse.html?code=%0A%2F%2F%20Function%20declaration%0Afunction%20addition%28x%2C%20y%29%7B%0A%20%20var%20answer%20%3D%20x%20%2B%20y%3B%0A%20%20console.log%28answer%29%3B%0A%7D%0A%0A%2F%2F%20Calling%20the%20function%0Aaddition%2810%2C20%29%3B#)
 
+
+AST: 컴퓨터에서 소스코드의 추상화 논리구조 트리. 코드의 최적화를 위해 사용되어 지고, 디테일한 모든 코드의 표현이 포함되지는 않는다.
+예전에는 full-codegen 컴파일러가 AST를 통해 빠른 컴파일을 했으나. 지금은 없어지고 inginition이 네이티브 코드로 컴파일한다. 
+
+
+
+
 선언이든 호이스팅을 피해갈수는 없는것이였다. 자세한 부분은 나중에 parse 과정과 결과물 분석을 통해 더 파봐야 겠지만. 
 
 [parser.cc](https://github.com/v8/v8/blob/main/src/parsing/parser.cc)
