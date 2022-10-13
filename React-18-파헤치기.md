@@ -1,4 +1,4 @@
-![](https://velog.velcdn.com/images%2Fdev-mish-mash%2Fpost%2F56804715-f8f5-4742-a9f7-27d9f4702c1a%2F%EB%A6%AC%EC%95%A1%ED%8A%B8%20%EB%A0%8C%EB%8D%94%20%EA%B3%BC%EC%A0%95.gif)## 어떤것이 새로워 졌나 ?!
+## 어떤것이 새로워 졌나 ?!
 
 제가 생각한 핵심 변경점 4가지
 
@@ -52,3 +52,4 @@ const fun = () => {
 > 2. 커밋 단계에서는 돔 업데이트가 진행된다. 조정 단계에서 전달된 새로운 추상화된 정보를 통해 실제 돔에 반영한다. 
 [설명](https://blog.logrocket.com/deep-dive-react-fiber/#commit-phase)
 
+![](https://velog.velcdn.com/images%2Fdev-mish-mash%2Fpost%2F56804715-f8f5-4742-a9f7-27d9f4702c1a%2F%EB%A6%AC%EC%95%A1%ED%8A%B8%20%EB%A0%8C%EB%8D%94%20%EA%B3%BC%EC%A0%95.gif)
