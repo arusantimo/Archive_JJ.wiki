@@ -49,7 +49,7 @@ const fun = () => {
 2. 랜더 >> 재조정
 3. 커밋 ~!! (마운트)
 
-> 1. 트리거는 setState 호출, 또는 React DOM render 함수를 강제로 다시 호출 하는 것등으로 할수 있다.   
+> 1. 트리거는 setState 호출, props 변경, 컴포넌트가 구족하는 context value 변경, React DOM render 함수를 강제로 다시 호출 하는 것등으로 할수 있다. 
 보틍의 경우를 만 설명한다면 컴포넌트에서 state와 props에 변화감지를 하게 되어 해당 컴포넌트는 Dirty check 수행 한다. 
 
 > 2. render 함수는 상태 갱신에 의해 새로운 엘리먼트를 반환한다. 트리구조 비교는 복잡도 문제가 있기때문에, 리액트는 key, props를 통해 변경되어야 할 놈 아닌놈을 구별한다.  
@@ -61,5 +61,9 @@ const fun = () => {
 alternate tree를 통해 업데이트 될 돔 정보를 얻고 Effect list를 통해 변경할 엘리먼트 정보를 담고 있는 리스트로써 리스트에 없는 것은 새로운 업데이트 요소가 아니므로 리랜더링시  
 업데이트 되지 않는다. 리스트에 있는 요소로 리랜더링 되면서 useEffect가 이때 실행 된다. 
 [설명](https://blog.logrocket.com/deep-dive-react-fiber/#commit-phase)
-
+![콜스텍](https://blog.logrocket.com/wp-content/uploads/2019/11/function-call-stack-1.png)
 ![](https://velog.velcdn.com/images%2Fdev-mish-mash%2Fpost%2F56804715-f8f5-4742-a9f7-27d9f4702c1a%2F%EB%A6%AC%EC%95%A1%ED%8A%B8%20%EB%A0%8C%EB%8D%94%20%EA%B3%BC%EC%A0%95.gif)
+
+랜더링에 대해서는 이정도로 줄이고, 이제 자동배치와 연관지어  생각해 보자.  
+
+가상돔을 쓰는 근본적이 이유에서 알수 있는 불필요한 랜더를 줄잀수 있는 것이다. 특히 리액트는 랜더 효율화에 관심이 아주 많다. 
