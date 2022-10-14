@@ -42,7 +42,7 @@ const fun = () => {
 
 ### 랜더 전반적인 과정 살짝 딮하게 설명
 
-Dirty components. 
+컴포넌트에서 state와 props에 변화감지를 하게 되면 해당 컴포넌트는 Dirty component로 등록된다.  
 
 1. 랜더호출 >> 재조정
 2. 커밋 ~!! (마운트)
