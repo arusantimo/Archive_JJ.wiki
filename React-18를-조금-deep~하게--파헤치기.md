@@ -64,6 +64,8 @@ alternate tree를 통해 업데이트 될 돔 정보를 얻고 Effect list를 �
 ![콜스텍](https://blog.logrocket.com/wp-content/uploads/2019/11/function-call-stack-1.png)
 ![](https://velog.velcdn.com/images%2Fdev-mish-mash%2Fpost%2F56804715-f8f5-4742-a9f7-27d9f4702c1a%2F%EB%A6%AC%EC%95%A1%ED%8A%B8%20%EB%A0%8C%EB%8D%94%20%EA%B3%BC%EC%A0%95.gif)
 
-랜더링에 대해서는 이정도로 줄이고, 이제 자동배치와 연관지어  생각해 보자.  
+랜더링과 자동배칭에 대해서 연관지어  생각해 보자.  
+가상돔을 쓰는 근본적이 이유에서 알수 있는 불필요한 랜더를 줄잀수 있는 것이다.
+[[자동 배칭  토론]](https://github.com/reactwg/react-18/discussions/21)
+[[code]](https://github.com/facebook/react/blob/163e81c1f88a47749e092f2d5b31b7c919f07de8/packages/react/src/ReactCurrentActQueue.js)
 
-가상돔을 쓰는 근본적이 이유에서 알수 있는 불필요한 랜더를 줄잀수 있는 것이다. 특히 리액트는 랜더 효율화에 관심이 아주 많다. 
