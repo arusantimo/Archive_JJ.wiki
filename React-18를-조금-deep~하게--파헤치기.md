@@ -67,5 +67,6 @@ alternate tree를 통해 업데이트 될 돔 정보를 얻고 Effect list를 �
 랜더링과 자동배칭에 대해서 연관지어  생각해 보자.  
 가상돔을 쓰는 근본적이 이유에서 알수 있는 불필요한 랜더를 줄잀수 있는 것이다.
 [[자동 배칭  토론]](https://github.com/reactwg/react-18/discussions/21)
-[[code]](https://github.com/facebook/react/blob/163e81c1f88a47749e092f2d5b31b7c919f07de8/packages/react/src/ReactCurrentActQueue.js)
+[[사용 큐 소스코드]](https://github.com/facebook/react/blob/163e81c1f88a47749e092f2d5b31b7c919f07de8/packages/react/src/ReactCurrentActQueue.js)
 
+[[리액트 소스코드 설명글]](https://holmeshe.me/understanding-react-js-source-code/)
