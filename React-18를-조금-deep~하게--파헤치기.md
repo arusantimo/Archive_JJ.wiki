@@ -72,3 +72,12 @@ alternate tree를 통해 업데이트 될 돔 정보를 얻고 Effect list를 �
 [[사용 큐 소스코드]](https://github.com/facebook/react/blob/163e81c1f88a47749e092f2d5b31b7c919f07de8/packages/react/src/ReactCurrentActQueue.js)
 
 [[리액트 소스코드 설명글]](https://holmeshe.me/understanding-react-js-source-code/)
+
+## 동시성 모드
+
+돔이 랜더링 되는 동안 모든 작업이 차단 되는 것을 방지하기 위한 업데이트!!
+
+사용자 이벤트가 실행되는 동안 동시성을 위해 우리는 여러가지 차선책으로 작업하고 있었음. (디바운스, 쓰로틀링, setTimer 등등)  
+하지만 완벽하게 동시성 보장이 되지 않음!. (모든 우회 방법은 지연처리가 기반되어 있고, 이건 비확정적임..)
+
+
