@@ -55,7 +55,7 @@ const fun = (val) => {
 2. 랜더 >> 재조정
 3. 커밋 ~!! (마운트)
 
-> 1. 트리거는 setState 호출, props 변경, 컴포넌트가 구족하는 context value 변경, React DOM render 함수를 강제로 다시 호출 하는 것등으로 할수 있다. 
+> 1. 트리거는 setState 호출, props 변경, 컴포넌트가 구독하는 context value 변경, 초기 랜더 함수를 강제로 다시 호출 하는 것등으로 할수 있다. 
 보틍의 경우를 만 설명한다면 컴포넌트에서 state와 props에 변화감지를 하게 되어 해당 컴포넌트는 Dirty check 수행 한다. 
 
 > 2. render 함수는 상태 갱신에 의해 새로운 엘리먼트를 반환한다. 트리구조 비교는 복잡도 문제가 있기때문에, 리액트는 key, props를 통해 변경되어야 할 놈 아닌놈을 구별한다.  
