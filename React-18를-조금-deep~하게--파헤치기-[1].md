@@ -23,10 +23,11 @@ const fun = (val, val2) => {
 };
 
 // 자동 배치 안됨
-const fun = () => {
+const fun = (val) => {
+  setValue(val);
   // fetch
   fetch().then((response) => {
-    setValue((prev) => response);
+    setValue3((prev) => response);
     setValue2((prev) => response);
   });
 };
@@ -133,10 +134,6 @@ useDeferredValue의 경우는 필수 조건 설정(으로 업데이트를 지연
 2. useSyncExternalStore를 사용해서 외부 상태로 랜더링을 다시 실행
 
 2번의 경우 랜더링 시간이 외부상태의 변경되기 까지로 지연 되는것이기 때문에 랜더링 시간이 지연되는 단점이 있으나, tearing발생을 막을 수 있다.
-
-
-
-
 
 
 
