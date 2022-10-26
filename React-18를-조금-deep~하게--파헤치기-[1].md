@@ -105,7 +105,7 @@ A가 내부 정의된 로직을 모두 실행하고 완료 되기 전까지는 B
 
 CPU binding, IO binding, observer, async await, generate, call back, file IO 등등을 이곳에 대입해 보면 이해하기 편해진다.
 
-### 18에서의 동시성 업데이트
+### 18에서의 동시성 업데이트 useTransition!
 
 일반적으로 리액트 상태 업데이트 케이스를 2가지 전환 긴급으로 정의했지만 좀 더 정밀하게 말한다면 4가지 추상화된 정의 합성 케이스 4*4 를 들수 있다.  
 block하거나 sync한 업데이트를 분기 위해서 이번에 18버전에서는 useTransition hook이 도입되었다. 바람직하지 않는 상태 업데이트를 방어 하고 대기 상태까지 알수 있다.  
