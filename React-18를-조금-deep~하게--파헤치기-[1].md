@@ -92,8 +92,9 @@ alternate tree를 통해 업데이트 될 돔 정보를 얻고 Effect list를 �
 자바스크립트는 기본적으로 싱글 스레드 언어이기 때문에. 동시성을 보장하기 위해서 이벤트 루프라는 시스템을 사용한다.
 
 이벤트(액션)에 기반한 것이기 떄문에 우리는 이것을 이해 하기 위해 (동기,비동기) (블록, 논블록)이란 정의애 대해서 알아야한다.  
-동기/비동기, 리액티브 프로그래밍에 대해서 스터디 하다가 보면 이런 계념을 ![](https://user-images.githubusercontent.com/43923432/131020865-c1204a48-5bc4-4672-b36b-8f00295c6deb.png)
-공부하게 된다. 우리가 웹개발 관점으로 보면 block nonBlock은 제어권(함수의 실행 권한) sync는 (실행 결과 필요 유무)순서와 결과를 말한다.  
+  
+![](https://user-images.githubusercontent.com/43923432/131020865-c1204a48-5bc4-4672-b36b-8f00295c6deb.png)  
+우리가 웹개발 관점으로 보면 block nonBlock은 제어권(함수의 실행 권한) sync는 (실행 결과 필요 유무)순서와 결과를 말한다.  
 CPU binding, IO binding, observer, async await, generate, call back, file IO 등등을 이곳에 대입해 보면 이해하기 편해진다.
 
 ### 18에서의 동시성 업데이트
