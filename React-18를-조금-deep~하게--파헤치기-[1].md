@@ -1,6 +1,7 @@
 ## 어떤것이 새로워 졌나 ?!
 
 **주의사항 createRoot 사용시 strict mode 사용하려면 5.x 리액트 라우터 호환성 문제가 있어서 라우터도 업데이트 해야함.**
+![](https://miro.medium.com/max/1400/1*S7ITepkEa1dI6NNGsgL5LA.jpeg). 
 
 제가 생각한 핵심 변경점 4가지
 
