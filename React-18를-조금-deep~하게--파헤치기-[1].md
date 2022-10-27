@@ -1,7 +1,8 @@
 ## 어떤것이 새로워 졌나 ?!
 
+
+![](https://miro.medium.com/max/1400/1*S7ITepkEa1dI6NNGsgL5LA.jpeg)
 **주의사항 createRoot 사용시 strict mode 사용하려면 5.x 리액트 라우터 호환성 문제가 있어서 라우터도 업데이트 해야함.**
-![](https://miro.medium.com/max/1400/1*S7ITepkEa1dI6NNGsgL5LA.jpeg). 
 
 제가 생각한 핵심 변경점 4가지
 
@@ -69,7 +70,9 @@ alternate tree를 통해 업데이트 될 돔 정보를 얻고 Effect list를 �
 업데이트 되지 않는다. 리스트에 있는 요소로 리랜더링 되면서 useEffect가 이때 실행 된다. 
 [설명](https://blog.logrocket.com/deep-dive-react-fiber/#commit-phase)
 ![콜스텍](https://blog.logrocket.com/wp-content/uploads/2019/11/function-call-stack-1.png)
-![](https://velog.velcdn.com/images%2Fdev-mish-mash%2Fpost%2F56804715-f8f5-4742-a9f7-27d9f4702c1a%2F%EB%A6%AC%EC%95%A1%ED%8A%B8%20%EB%A0%8C%EB%8D%94%20%EA%B3%BC%EC%A0%95.gif)
+![](https://velog.velcdn.com/images%2Fdev-mish-mash%2Fpost%2F56804715-f8f5-4742-a9f7-27d9f4702c1a%2F%EB%A6%AC%EC%95%A1%ED%8A%B8%20%EB%A0%8C%EB%8D%94%20%EA%B3%BC%EC%A0%95.gif). 
+출처 @dev-mish-mash님 블로그
+
 
 랜더링과 자동배칭에 대해서 연관지어  생각해 보자.  
 가상돔을 쓰는 근본적이 이유에서 알수 있는 불필요한 랜더를 줄잀수 있는 것이다.
@@ -88,7 +91,7 @@ alternate tree를 통해 업데이트 될 돔 정보를 얻고 Effect list를 �
 하지만 완벽하게 동시성 보장이 되지 않음!. (모든 우회 방법은 지연처리가 기반되어 있고, 이건 비확정적임..)  * API 사용법 예제 코드는 따로 다루진 않으려 한다
 
 ### 동시성이란?
-
+![ 동시성](https://steemitimages.com/p/D5zH9SyxCKdBnJaFeHnL3svQi9ZN2XzXDbzH7Wc9r2LWh2GLrpbbYJibKUFTLpeTm13mhQ3o2XmxHZJQj7TdUxAc3K9pZuzHRFrLX5Mn6mDwnVTxSizJjDTm5w6eLUxfAmLBMY?format=match&mode=fit&width=640)  
 실제 물리적으로 동시에 일어나는것이 아닌, 흐름을 돌아가며 실행시켜 동시에 일어나는것 처럼 보이게 한다.(병렬 처리와는 다름!)
 자바스크립트는 기본적으로 싱글 스레드 언어이기 때문에. 동시성을 보장하기 위해서 이벤트 루프라는 시스템을 사용한다.
 
@@ -128,6 +131,8 @@ useDeferredValue의 경우는 필수 조건 설정(으로 업데이트를 지연
 이문제는 아주 살짝만 고민해 보면 이해가 바로 간다. 우리는 이제 임의로 업데이트를 동기 비동기화 할수 있기 때문에 업데이트 중간  
 외부 상태에 따라 업데이트 하는 경우 우리가 업데이트 지연 처리하는것과 통합되지 않는 플로우이기 때문에 이전의 강제 업데이트에 비해 시작적 불인치가 일어날 수 있을 것이다.  
 [tearing 토론](https://github.com/reactwg/react-18/discussions/69)
+
+![](https://user-images.githubusercontent.com/2440089/124805949-29edc180-df2a-11eb-9621-4cd9c5d0bc5c.png)
 
 대부분의 규모가 있는 프로젝트의 경우 외부 상태관리 툴을 쓰기때문에 이런 경우 상태 불일치가 많이 일어날수 있다. 대부분의 상태관리 툴에서는 상태 변경에 대한 액션을 캡슐화 하여
 새로운 상태를 반환하는 것으로 되어 있어서 이번에 새로 나온 훅을 사용하지 않고 랜더링 성능 향상을 기대할 수 있는데, 혼용하여 내부 상태와 통합 하여 사용한 경우라면 문제가 될것이다.  
