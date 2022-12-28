@@ -99,7 +99,7 @@ f5();
 하지만 이것으로는 완벽하게 코드가 순서상으로 보장된 느낌이 없기 때문에 async await 문법으로 교정하면 좋습니다.  
 
 깨알 Tip
-- async 함수만으로는 비동기작동 X await 필수!!!
+- async 함수만으로는 비동기작동 X await 필수!!! (의외로 모르는 사람 많음..)
 - 모든 프라미스 동작은 마이크로태스크 큐라 불리는 내부 프라미스 잡큐 에 들어가서 처리되기 때문에 프라미스는 항상 비동기로 처리. [마이크로태스크 MDN](https://developer.mozilla.org/ko/docs/Web/API/HTML_DOM_API/Microtask_guide)
 - setTime아웃등은 매크로태스크로 순서상 마이크로태스크 이후 처리
 ![ddd](https://uploads.disquscdn.com/images/9466d8aa53fc5b3e63a92858a94bb429df02bbd20012b738f0461343beaa6f90.gif?w=800&h=409)
