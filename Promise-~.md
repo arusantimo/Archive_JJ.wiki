@@ -18,7 +18,8 @@ Promise는 현재에는 당장 얻을 수는 없지만 언젠가는 얻을수 �
 
 ![image](https://user-images.githubusercontent.com/4675672/209281904-e823e454-7f2d-456b-8b9c-b2c902726ba9.png)
 
-하지만 독립적인 이벤트가 현재 코드흐름에서 의존적인 것이라면, 우리는 이벤트를 제어하거나 결과를 통보 받아야 합니다.   [ (제어의 흐름 ) > 이부분은 동시성 글에 있음. ] [동시성](https://github.com/arusantimo/Archive_JJ/wiki/React-18%EB%A5%BC-%EC%A1%B0%EA%B8%88-deep~%ED%95%98%EA%B2%8C--%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0-%5B1%5D#%EB%8F%99%EC%8B%9C%EC%84%B1)
+하지만 독립적인 이벤트가 현재 코드흐름에서 의존적인 것이라면, 우리는 이벤트를 제어하거나 결과를 통보 받아야 합니다.  
+[ (제어의 흐름 ) > 이부분은 동시성 글에 있음. ] [동시성](https://github.com/arusantimo/Archive_JJ/wiki/React-18%EB%A5%BC-%EC%A1%B0%EA%B8%88-deep~%ED%95%98%EA%B2%8C--%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0-%5B1%5D#%EB%8F%99%EC%8B%9C%EC%84%B1)
 
 예시로는 다음 페이지로 이동하는 동작이 있습니다. (다음 페이지로 이동하기 위한 독립 이벤트가 실행되고 준비가 되면 현재 흐름에서 변화를 감지하고 이동한다.) 
 
